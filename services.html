@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Md. Rana Islam</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --primary-color: #39FF14; --bg-dark: #000000; --card-bg: #0a0a0a; --text-light: #ffffff; --text-muted: #888888; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background-color: var(--bg-dark); color: var(--text-light); }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 15px 10%; background: rgba(0,0,0,0.95); border-bottom: 1px solid #1a1a1a; position: sticky; top: 0; z-index: 1000; }
+        .logo-container { display: flex; align-items: center; gap: 12px; }
+        .logo-img { width: 50px; height: 50px; border-radius: 50%; border: 2px solid var(--primary-color); object-fit: cover; }
+        nav ul { display: flex; list-style: none; gap: 20px; }
+        nav ul li a { color: var(--text-light); text-decoration: none; font-size: 0.9rem; text-transform: uppercase; }
+        nav ul li a:hover { color: var(--primary-color); }
+
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding: 80px 10%; }
+        .s-card { background: var(--card-bg); padding: 40px; border-radius: 20px; border: 1px solid #1a1a1a; text-align: center; transition: 0.4s; }
+        .s-card:hover { border-color: var(--primary-color); transform: translateY(-10px); box-shadow: 0 10px 30px rgba(57, 255, 20, 0.1); }
+        .s-card i { font-size: 3rem; color: var(--primary-color); margin-bottom: 20px; }
+        footer { padding: 30px; text-align: center; border-top: 1px solid #1a1a1a; color: var(--text-muted); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="pi/rkb rana-fotor-bg-remover-2025070504421.png" class="logo-img" alt="Logo">
+            <div><h3 style="font-size: 1rem;">Md. Rana Islam</h3><p style="font-size: 0.7rem; color: var(--primary-color);">Kotbari, Cumilla</p></div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" style="color: var(--primary-color);">Services</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="services-grid">
+        <div class="s-card"><i class="fas fa-user-secret"></i><h3>Cyber Security</h3><p>Offensive Security & Penetration Testing.</p></div>
+        <div class="s-card"><i class="fas fa-bezier-curve"></i><h3>Graphic Design</h3><p>Branding & Creative Visuals under RKB ZONE.</p></div>
+        <div class="s-card"><i class="fas fa-video"></i><h3>Video Editing</h3><p>Editing with DaVinci Resolve.</p></div>
+    </div>
+    <footer><p>&copy; 2026 MD. RANA ISLAM</p></footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.style.opacity = "1"; entry.target.style.transform = "translateY(0)"; } }); });
+        document.querySelectorAll('.s-card').forEach(el => { el.style.opacity = "0"; el.style.transform = "translateY(30px)"; el.style.transition = "all 0.8s ease-out"; observer.observe(el); });
+    </script>
+</body>
+</html>

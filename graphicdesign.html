@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphic Design | Md. Rana Islam</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* --- CSS VARIABLES --- */
+        :root {
+            --primary-color: #39FF14; /* স্ক্রিনশটের মতো নিয়ন গ্রিন */
+            --bg-dark: #000000;
+            --card-bg: #0a0a0a;
+            --text-light: #ffffff;
+            --text-muted: #888888;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background-color: var(--bg-dark); color: var(--text-light); line-height: 1.6; }
+
+        /* --- COMMON HEADER --- */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 10%;
+            background-color: rgba(0, 0, 0, 0.95);
+            border-bottom: 1px solid #1a1a1a;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: 2px solid var(--primary-color);
+            object-fit: cover;
+            box-shadow: 0 0 15px rgba(57, 255, 20, 0.3);
+        }
+
+        .logo-text h3 {
+            font-size: 1.2rem;
+            color: #ffffff;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .logo-text p {
+            font-size: 0.75rem;
+            color: var(--primary-color);
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 0;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            transition: 0.3s ease;
+        }
+
+        nav ul li a:hover { color: var(--primary-color); }
+
+        /* --- DESIGN SECTION --- */
+        .design-wrapper { padding: 60px 10%; max-width: 1200px; margin: 0 auto; }
+        .section-header { text-align: center; margin-bottom: 50px; }
+        .section-header h1 { font-size: 2.5rem; letter-spacing: 2px; text-transform: uppercase; color: var(--primary-color); }
+        .line { width: 80px; height: 4px; background: var(--primary-color); margin: 10px auto; border-radius: 2px; }
+
+        .design-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .design-card {
+            background: var(--card-bg);
+            padding: 35px;
+            border-radius: 15px;
+            border: 1px solid #1a1a1a;
+            transition: 0.3s ease;
+        }
+
+        .design-card:hover {
+            border-color: var(--primary-color);
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(57, 255, 20, 0.1);
+        }
+
+        .icon-box { font-size: 2.5rem; color: var(--primary-color); margin-bottom: 20px; }
+        .design-card h3 { font-size: 1.5rem; margin-bottom: 15px; border-bottom: 1px solid #222; padding-bottom: 10px; }
+
+        .design-list { list-style: none; margin-top: 15px; }
+        .design-list li { margin-bottom: 12px; display: flex; align-items: center; gap: 10px; color: var(--text-muted); font-size: 0.95rem; }
+        .design-list li i { color: var(--primary-color); font-size: 0.8rem; }
+
+        .tool-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+        .tag {
+            background: #111;
+            border: 1px solid #333;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        /* --- FOOTER --- */
+        footer { padding: 40px; text-align: center; border-top: 1px solid #1a1a1a; margin-top: 50px; }
+        .footer-socials a { color: #fff; font-size: 1.5rem; margin: 0 10px; }
+
+        @media (max-width: 768px) {
+            header { flex-direction: column; padding: 20px; gap: 15px; }
+            .design-wrapper { padding: 40px 5%; }
+            .section-header h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="pi/rkb rana-fotor-bg-remover-2025070504421.png" class="logo-img" alt="Md. Rana Islam">
+            <div class="logo-text">
+                <h3>Md. Rana Islam</h3>
+                <p>KOTBARI, CUMILLA</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="services.html">SERVICES</a></li>
+                <li><a href="Contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="design-wrapper">
+        <div class="section-header">
+            <h1>Graphic Design & Branding</h1>
+            <div class="line"></div>
+            <p style="color: var(--text-muted); margin-top: 15px;">Creative visuals and unique identities crafted under <strong>RKB ZONE</strong>.</p>
+        </div>
+
+        <div class="design-grid">
+            <div class="design-card">
+                <div class="icon-box"><i class="fas fa-bezier-curve"></i></div>
+                <h3>Brand Identity</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted);">আমি একটি ব্র্যান্ডের পরিচয় বা লোগো এমনভাবে তৈরি করি যা মানুষের মনে দীর্ঘস্থায়ী ছাপ ফেলে।</p>
+                <ul class="design-list">
+                    <li><i class="fas fa-check-circle"></i> Professional Logo Design</li>
+                    <li><i class="fas fa-check-circle"></i> Business Card & Stationery</li>
+                    <li><i class="fas fa-check-circle"></i> Brand Style Guides</li>
+                </ul>
+            </div>
+
+            <div class="design-card">
+                <div class="icon-box"><i class="fas fa-palette"></i></div>
+                <h3>Design Arsenal</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted);">সেরা আউটপুট দেওয়ার জন্য আমি ইন্ডাস্ট্রির সেরা টুলসগুলো ব্যবহার করি।</p>
+                <div class="tool-tags">
+                    <span class="tag">Adobe Illustrator</span>
+                    <span class="tag">Adobe Photoshop</span>
+                    <span class="tag">Canva Pro</span>
+                    <span class="tag">Figma</span>
+                </div>
+            </div>
+
+            <div class="design-card">
+                <div class="icon-box"><i class="fas fa-ad"></i></div>
+                <h3>Marketing Visuals</h3>
+                <ul class="design-list">
+                    <li><i class="fas fa-check-circle"></i> Social Media Post Design</li>
+                    <li><i class="fas fa-check-circle"></i> Youtube Thumbnail Design</li>
+                    <li><i class="fas fa-check-circle"></i> Event & Waz Mahfil Posters</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-socials">
+            <a href="https://www.facebook.com/rkbraana"><i class="fab fa-facebook"></i></a>
+            <a href="https://github.com/mdrakiburana-spec"><i class="fab fa-github"></i></a>
+        </div>
+        <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 15px;">
+            &copy; 2026 MD. RANA ISLAM | RKB ZONE | All Rights Reserved.
+        </p>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = "1";
+                    entry.target.style.transform = "translateY(0)";
+                }
+            });
+        });
+
+        document.querySelectorAll('.design-card, .section-header').forEach(el => {
+            el.style.opacity = "0";
+            el.style.transform = "translateY(30px)";
+            el.style.transition = "all 0.8s ease-out";
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

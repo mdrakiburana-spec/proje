@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md. Rana Islam | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* --- CSS VARIABLES --- */
+        :root {
+            --primary-color: #39FF14; /* Neon Green */
+            --bg-dark: #000000;
+            --card-bg: #0a0a0a;
+            --text-light: #ffffff;
+            --text-muted: #888888;
+            --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: var(--font-main); background-color: var(--bg-dark); color: var(--text-light); scroll-behavior: smooth; }
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+
+        /* --- NAVIGATION & LOGO --- */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 10%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 1000;
+            border-bottom: 1px solid #1a1a1a;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-img {
+            width: 55px; /* লোগোর সাইজ */
+            height: 55px;
+            border-radius: 50%; /* ছবি গোল করার ম্যাজিক কোড */
+            object-fit: cover;
+            border: 2px solid var(--primary-color);
+            box-shadow: 0 0 10px rgba(57, 255, 20, 0.3);
+        }
+
+        .logo-text h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: var(--text-light);
+        }
+
+        .logo-text p {
+            font-size: 0.75rem;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        nav ul { display: flex; list-style: none; gap: 25px; }
+        nav ul li a { font-size: 0.85rem; text-transform: uppercase; font-weight: 600; letter-spacing: 1px; }
+        nav ul li a:hover { color: var(--primary-color); }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .hero h1 { font-size: 3.5rem; letter-spacing: 5px; margin-bottom: 10px; }
+        .hero p { color: var(--primary-color); font-size: 1.1rem; margin-bottom: 30px; }
+        
+        .btn {
+            padding: 12px 35px;
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+            font-weight: bold;
+            border-radius: 5px;
+            text-transform: uppercase;
+        }
+        .btn:hover { background: var(--primary-color); color: #000; box-shadow: 0 0 20px var(--primary-color); }
+
+        /* --- SKILLS & SERVICES (Common Styles) --- */
+        section { padding: 80px 10%; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .line { width: 60px; height: 3px; background: var(--primary-color); margin: 10px auto; }
+
+        .services-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 25px; 
+        }
+        .service-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #1a1a1a;
+            text-align: center;
+            transition: 0.3s;
+        }
+        .service-card:hover { border-color: var(--primary-color); transform: translateY(-5px); }
+        .service-card i { font-size: 2.5rem; color: var(--primary-color); margin-bottom: 15px; }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            header { padding: 15px 5%; flex-direction: column; gap: 15px; }
+            .hero h1 { font-size: 2.2rem; }
+            nav ul { gap: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="pi/rkb rana-fotor-bg-remover-2025070504421.png" class="logo-img" alt="Md. Rana Islam">
+            <div class="logo-text">
+                <h3>Md. Rana Islam</h3>
+                <p>Kotbari, Cumilla</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>MD. RANA ISLAM</h1>
+        <p>Cybersecurity Enthusiast & Graphic Designer</p>
+        <a href="#about" class="btn">Explore More</a>
+    </section>
+
+    <section id="services">
+        <div class="section-title">
+            <h2>What I Do</h2>
+            <div class="line"></div>
+        </div>
+        <div class="services-grid">
+            <a href="CyberSecurity.html">
+            <div class="service-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Cyber Security</h3>
+                <p style="color: var(--text-muted);">Learning Offensive Security & Penetration Testing.</p>
+            </div></a>
+            <div class="service-card">
+                <a href="graphicdesign.html">
+                <i class="fas fa-bezier-curve"></i>
+                <h3>Graphic Design</h3>
+                <p style="color: var(--text-muted);">Creative visuals and branding under RKB ZONE.</p>
+            </div></a>
+            <div class="service-card">
+                <a href="buildingresponsive.html">
+                <i class="fas fa-code"></i>
+                <h3>Web Development</h3>
+                <p style="color: var(--text-muted);">Building responsive and modern websites.</p>
+            </div></a>
+        </div>
+    </section>
+
+    <footer style="padding: 40px; text-align: center; border-top: 1px solid #1a1a1a;">
+        <div style="margin-bottom: 20px;">
+            <a href="https://www.facebook.com/rkbraana" style="margin: 0 10px; font-size: 1.2rem;"><i class="fab fa-facebook"></i></a>
+            <a href="https://github.com/mdrakiburana-spec" style="margin: 0 10px; font-size: 1.2rem;"><i class="fab fa-github"></i></a>
+        </div>
+        <p style="font-size: 0.8rem; color: var(--text-muted);">&copy; 2026 MD. RANA ISLAM | RKB ZONE</p>
+    </footer>
+
+</body>
+</html>
